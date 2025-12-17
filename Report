@@ -1,0 +1,17 @@
+To prepare the HR dataset for analysis, I started by checking for missing values and duplicate records.
+Fortunately, the data was complete and contained no duplicates, which meant I could move forward without imputation or row removal.
+Next, I converted the Hire_Date column into a proper datetime format and extracted year, month, and day to create numeric features that are easier to analyze.
+Irrelevant identifiers such as employee IDs, names, and location fields were dropped since they don’t contribute to attrition modeling.
+I then handled outliers in salary and years of experience using the IQR method, capping extreme values to reduce skewness.
+ Finally, categorical variables were encoded into numeric form and key numeric features were standardized to ensure fair treatment during modeling.
+The result is a clean, structured dataset that is free of duplicates, has capped outliers, and is ready for exploratory analysis and machine learning.
+
+usiness Recommendations
+usiness Recommendations
+Based on the analysis and model results, three clear priorities emerge for HR:
+- Ensure Salary Equity
+Departments with lower median salaries are experiencing higher attrition. Reviewing and adjusting pay bands will help reduce turnover and improve fairness across the organization.
+- Strengthen Career Growth Opportunities
+Mid‑level employees (around 4–7 years of experience) with stagnant performance ratings are more likely to leave. Offering structured career paths, mentorship, and skill development programs can keep this group engaged.
+- Implement an Early Warning System
+Even with modest accuracy, model probabilities can be used to flag employees at risk of leaving. A monthly dashboard that highlights these cases will allow managers to intervene proactively with support and retention strategies.
